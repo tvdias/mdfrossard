@@ -67,7 +67,7 @@ Este caso exige mais atenção. Uma coroa definitiva é projetada para durar ano
 Na nossa clínica, tratamos casos de queda de prótese com prioridade. Nossa abordagem inclui:
 1.  **Avaliação Radiográfica:** Verificamos se há cárie ou fratura interna.
 2.  **Limpeza e Desinfecção:** Preparamos o dente e a coroa para uma nova adesão.
-3.  **Recimentação ou Nova Peça:** Se a {% post_link coroa-dentaria "coroa" %} estiver em perfeito estado e o dente saudável, fazemos a colagem imediata. Caso contrário, planejamos uma nova peça com tecnologia digital para garantir um ajuste perfeito.
+3.  **Recimentação ou Nova Peça:** Se a {% post_link coroa-dentaria "coroa" %} estiver em perfeito estado e o dente saudável, fazemos a colagem imediata. Caso contrário, planejamos uma nova peça com tecnologia digital para garantir um ajuste perfeito. Entenda as opções na nossa página de [prótese dentária](/tratamentos/protese-dentaria/).
 
 ---
 
