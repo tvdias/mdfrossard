@@ -112,7 +112,7 @@ const safeData = (key, fallback = '') => typeof data !== 'undefined' && data[key
 </section>
 <% } %>
 
-<% if (typeof testimonials !== 'undefined' && testimonials.length > 0) { %>
+<% if (typeof page_testimonials !== 'undefined' && page_testimonials.length > 0) { %>
 <!-- Prova social: depoimentos de pacientes -->
 <section class="treatment-social-proof section" style="background:#f6f3ee;" aria-labelledby="sp-heading">
     <div class="container">
@@ -120,13 +120,16 @@ const safeData = (key, fallback = '') => typeof data !== 'undefined' && data[key
             <h2 id="sp-heading">O que dizem nossos pacientes</h2>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:28px;">
-            <% testimonials.forEach(function(t, i) { %>
+            <% page_testimonials.forEach(function(t, i) { %>
             <figure class="reveal delay-<%= (i % 3) + 1 %>" style="margin:0;background:#fff;border:1px solid #e7e0d4;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px;">
                 <div style="color:#E0A100;letter-spacing:2px;font-size:0.95rem;">★★★★★</div>
                 <blockquote style="margin:0;font-size:1rem;line-height:1.6;color:#3a332c;">“<%= t.text %>”</blockquote>
                 <figcaption style="margin-top:auto;font-weight:600;color:#A6694A;">— <%= t.author %></figcaption>
             </figure>
             <% }) %>
+        </div>
+        <div style="text-align:center;margin-top:30px;">
+            <a href="/depoimentos/" class="btn btn-outline">Ver todos os depoimentos</a>
         </div>
         <p style="margin-top:22px;font-size:0.85rem;color:#8a8073;">Relatos espontâneos de pacientes, do acervo da clínica. Os resultados variam conforme cada caso e dependem de avaliação clínica individual.</p>
     </div>
