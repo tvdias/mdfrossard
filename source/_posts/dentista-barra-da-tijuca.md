@@ -73,7 +73,7 @@ Tem mais relatos na página de [depoimentos](/depoimentos/).
 ## Tratamentos na unidade da Barra
 
 - [Implante dentário](/tratamentos/implante-dentario/), de unitário a reabilitação completa com carga imediata
-- [Facetas e lentes de contato dental](/tratamentos/estetica-dental/)
+- [Facetas de porcelana](/tratamentos/facetas-de-porcelana/) e [lentes de contato dental](/tratamentos/lentes-de-contato-dental/)
 - [Clareamento dental](/tratamentos/clareamento-dental/)
 - [Tratamento de canal](/tratamentos/endodontia/)
 - [Tratamento de gengiva](/tratamentos/periodontia/)

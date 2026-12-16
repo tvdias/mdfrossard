@@ -72,7 +72,7 @@ Veja mais relatos na página de [depoimentos](/depoimentos/).
 
 ## Tratamentos na unidade de Botafogo
 
-Aqui você encontra [implante dentário em Botafogo](/implante-dentario-botafogo/) para repor dentes perdidos, [prótese](/tratamentos/protese-dentaria/) (coroas, pontes e prótese sobre implante), [facetas e lentes de contato dental](/tratamentos/estetica-dental/), [tratamento de canal](/tratamentos/endodontia/) feito com anestesia e tecnologia de precisão, [tratamento de gengiva](/tratamentos/periodontia/) com a Dra. Magali, e [ortodontia](/tratamentos/ortodontia/) para todas as idades.
+Aqui você encontra [implante dentário](/tratamentos/implante-dentario/) para repor dentes perdidos, [prótese](/tratamentos/protese-dentaria/) (coroas, pontes e prótese sobre implante), [facetas e lentes de contato dental](/tratamentos/estetica-dental/), [tratamento de canal](/tratamentos/endodontia/) feito com anestesia e tecnologia de precisão, [tratamento de gengiva](/tratamentos/periodontia/) com a Dra. Magali, e [ortodontia](/tratamentos/ortodontia/) para todas as idades.
 
 Também atendemos na [unidade da Barra da Tijuca](/dentista-barra-da-tijuca/), com a mesma equipe e a mesma estrutura.
 
